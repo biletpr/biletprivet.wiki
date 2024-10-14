@@ -1,6 +1,5 @@
 From February 16 to March 1, 2025, Dubai will host the Women's Open Tennis Championship at the Dubai Duty Free Tennis Stadium. This tournament has long been an important event in world tennis, bringing together the best tennis players on the planet on its courts.
-![Dubai Women's Tennis Championship](https://yandex.ru/images/search?pos=0&from=tabbar&img_url=https%3A%2F%2Featnstays.com%2Fwp-content%2Fuploads%2F2023%2F01%2FWTA-World-No.1-Iga-Swiatek-heads-a-star-starred-field-for-the-extravaganza-at-Dubai-Duty-Free-Tennis-Stadium-min-scaled-1.jpg&text=теннис+женщины+дубай&rpt=simage&lr=13)
-
+![Dubai Women's Tennis Championship](https://images.tennis.com/image/private/t_q-best/tenniscom-prd/skbahgb4wndfopugghgi.jpg)
 Since the tournament's inception in 1993, it has been an exclusively men's competition, but since 2001, women have also had the opportunity to compete in the prestigious championship. The prize fund attracts many famous athletes who are ready to compete for victory and valuable points in the WTA ranking.
 
 The winners of previous years were such tennis stars as Caroline Wozniacki, Elena Dementieva, Venus Williams. In 2024, Italian Jasmine Paolini won the tournament, demonstrating a high level of play and sportsmanship.
