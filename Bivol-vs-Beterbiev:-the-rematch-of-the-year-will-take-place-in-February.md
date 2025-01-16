@@ -1,0 +1,9 @@
+On February 22, 2025, the rematch between Dmitry Bivol and Artur Beterbiev will take place at the Kingdom Arena in Riyadh, an event that millions of boxing fans are eagerly awaiting. Two legendary light heavyweights will meet again in the ring to determine who is the strongest.
+
+In October 2024, their first meeting ended with a controversial decision by the judges, who gave the victory to Beterbiev. It was a rare case for Arthur: a fighter who had won 20 victories by knockout, for the first time in a long time failed to finish the fight ahead of schedule. At the same time, Dmitry Bivol suffered his first defeat in his professional career. Tickets are already on sale [https://kingdomarena-sa.com/events/255060](https://kingdomarena-sa.com/events/255060)!
+
+![Tickets for the fight between Bivol and Beterbiev](https://www.sostav.ru/blogs/images/feeds/62/122530.jpg)
+
+Now both boxers are in the top of the world rankings, regardless of their weight class. Beterbiev takes the 4th place, and Bivol - the 5th, which underlines the high level of their skill. Dmitry is confident that the knowledge gained in the first fight will help him better prepare for the rematch. At the same time, Artur emphasizes that he does not consider Bivol to be the most difficult opponent in his career, and intends to prove his superiority again.
+
+The fight will take place at the multifunctional "Kingdom Arena", which is known for its grandiose events. This evening, the audience will see six exciting fights, but the main event will be the battle of two titans. Tickets are already on sale, don't miss the chance to see the history of boxing live!
